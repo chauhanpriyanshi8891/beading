@@ -1,0 +1,2710 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Art of Brooch Beading | Handcrafted Elegance</title>
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Nunito:wght@300;400;500;600&display=swap)" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #8B6F6F;
+            --primary-dark: #6B4F4F;
+            --secondary: #D4A574;
+            --accent: #E8D5C4;
+            --gold: #C9A962;
+            --cream: #FDF8F3;
+            --dark: #2C2424;
+            --text: #4A3F3F;
+            --light-pink: #F5E6E0;
+            --sage: #A8B5A0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: var(--cream);
+            color: var(--text);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--cream);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--primary-dark);
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(253, 248, 243, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 20px rgba(139, 111, 111, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        nav.scrolled {
+            padding: 0.7rem 5%;
+            background: rgba(253, 248, 243, 0.98);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--primary-dark);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--secondary), var(--gold));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--secondary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-dark);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .menu-toggle span {
+            width: 25px;
+            height: 2px;
+            background: var(--primary-dark);
+            transition: all 0.3s ease;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--light-pink) 50%, var(--accent) 100%);
+            padding: 120px 5% 80px;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            font-weight: 700;
+            color: var(--dark);
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-text h1 span {
+            color: var(--secondary);
+            position: relative;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            color: var(--text);
+            margin-bottom: 2rem;
+            max-width: 500px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-family: 'Nunito', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            box-shadow: 0 4px 15px rgba(139, 111, 111, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(139, 111, 111, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--primary-dark);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .hero-visual {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .brooch-showcase {
+            width: 400px;
+            height: 400px;
+            position: relative;
+        }
+
+        .brooch-main {
+            width: 280px;
+            height: 280px;
+            background: linear-gradient(145deg, var(--gold), var(--secondary));
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 
+                0 20px 60px rgba(201, 169, 98, 0.4),
+                inset 0 -5px 20px rgba(0,0,0,0.1),
+                inset 0 5px 20px rgba(255,255,255,0.3);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .brooch-main::before {
+            content: '';
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, var(--cream) 0%, var(--light-pink) 50%, var(--accent) 100%);
+            border-radius: 50%;
+            border: 3px solid var(--gold);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(-50%, -50%) translateY(0); }
+            50% { transform: translate(-50%, -50%) translateY(-20px); }
+        }
+
+        .bead {
+            position: absolute;
+            border-radius: 50%;
+            animation: orbit 20s linear infinite;
+        }
+
+        .bead-1 {
+            width: 30px;
+            height: 30px;
+            background: radial-gradient(circle at 30% 30%, #fff, var(--gold));
+            top: 20px;
+            left: 50%;
+            animation-duration: 15s;
+        }
+
+        .bead-2 {
+            width: 20px;
+            height: 20px;
+            background: radial-gradient(circle at 30% 30%, #fff, var(--primary));
+            top: 50%;
+            right: 10px;
+            animation-duration: 18s;
+            animation-direction: reverse;
+        }
+
+        .bead-3 {
+            width: 25px;
+            height: 25px;
+            background: radial-gradient(circle at 30% 30%, #fff, var(--secondary));
+            bottom: 30px;
+            left: 30%;
+            animation-duration: 22s;
+        }
+
+        .bead-4 {
+            width: 15px;
+            height: 15px;
+            background: radial-gradient(circle at 30% 30%, #fff, var(--sage));
+            top: 40%;
+            left: 20px;
+            animation-duration: 12s;
+            animation-direction: reverse;
+        }
+
+        @keyframes orbit {
+            from { transform: rotate(0deg) translateX(180px) rotate(0deg); }
+            to { transform: rotate(360deg) translateX(180px) rotate(-360deg); }
+        }
+
+        .sparkle {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: white;
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+            animation: sparkle 2s ease-in-out infinite;
+        }
+
+        .sparkle:nth-child(5) { top: 10%; left: 20%; animation-delay: 0s; }
+        .sparkle:nth-child(6) { top: 30%; right: 15%; animation-delay: 0.5s; }
+        .sparkle:nth-child(7) { bottom: 20%; left: 15%; animation-delay: 1s; }
+        .sparkle:nth-child(8) { bottom: 40%; right: 25%; animation-delay: 1.5s; }
+
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0); }
+            50% { opacity: 1; transform: scale(1); }
+        }
+
+        /* Section Styles */
+        section {
+            padding: 100px 5%;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: var(--text);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .divider {
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(to right, var(--secondary), var(--gold));
+            margin: 1.5rem auto;
+            border-radius: 2px;
+        }
+
+        /* About Section */
+        .about {
+            background: white;
+        }
+
+        .about-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image-main {
+            width: 100%;
+            height: 500px;
+            background: linear-gradient(135deg, var(--light-pink), var(--accent));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-image-main::before {
+            content: '✨';
+            font-size: 8rem;
+            opacity: 0.3;
+        }
+
+        .floating-card {
+            position: absolute;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .floating-card.card-1 {
+            top: -20px;
+            right: -20px;
+        }
+
+        .floating-card.card-2 {
+            bottom: 40px;
+            left: -30px;
+        }
+
+        .floating-card h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .floating-card p {
+            font-size: 0.9rem;
+            color: var(--text);
+        }
+
+        .about-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--dark);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-content p {
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .feature-list {
+            list-style: none;
+            display: grid;
+            gap: 1rem;
+        }
+
+        .feature-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1rem;
+            background: var(--cream);
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .feature-list li:hover {
+            transform: translateX(10px);
+            background: var(--light-pink);
+        }
+
+        .feature-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--secondary), var(--gold));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        /* History Section */
+        .history {
+            background: linear-gradient(180deg, var(--cream) 0%, var(--light-pink) 100%);
+        }
+
+        .timeline {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 3px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--secondary), var(--gold), var(--primary));
+        }
+
+        .timeline-item {
+            display: flex;
+            justify-content: flex-end;
+            padding: 20px 40px 20px 0;
+            position: relative;
+            width: 50%;
+        }
+
+        .timeline-item:nth-child(even) {
+            justify-content: flex-start;
+            padding: 20px 0 20px 40px;
+            margin-left: 50%;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 30px rgba(0,0,0,0.08);
+            max-width: 400px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .timeline-content:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+        }
+
+        .timeline-dot {
+            width: 20px;
+            height: 20px;
+            background: var(--gold);
+            border: 4px solid white;
+            border-radius: 50%;
+            position: absolute;
+            right: -10px;
+            top: 30px;
+            box-shadow: 0 0 0 4px var(--secondary);
+        }
+
+        .timeline-item:nth-child(even) .timeline-dot {
+            right: auto;
+            left: -10px;
+        }
+
+        .timeline-content h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--primary-dark);
+            margin-bottom: 0.3rem;
+        }
+
+        .timeline-content .era {
+            color: var(--secondary);
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Materials Section */
+        .materials {
+            background: white;
+        }
+
+        .materials-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .material-card {
+            background: var(--cream);
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.4s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .material-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(to right, var(--secondary), var(--gold));
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .material-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .material-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(139, 111, 111, 0.15);
+        }
+
+        .material-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, var(--light-pink), var(--accent));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .material-card:hover .material-icon {
+            transform: scale(1.1) rotate(10deg);
+        }
+
+        .material-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+
+        .material-card p {
+            font-size: 0.95rem;
+            color: var(--text);
+        }
+
+        .material-details {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease;
+        }
+
+        .material-card.expanded .material-details {
+            max-height: 300px;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--accent);
+        }
+
+        .material-details ul {
+            list-style: none;
+            text-align: left;
+        }
+
+        .material-details li {
+            padding: 0.5rem 0;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .material-details li::before {
+            content: '•';
+            color: var(--secondary);
+            font-weight: bold;
+        }
+
+        /* Techniques Section */
+        .techniques {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--primary-dark) 100%);
+            color: white;
+        }
+
+        .techniques .section-header h2,
+        .techniques .section-header p {
+            color: white;
+        }
+
+        .techniques .divider {
+            background: linear-gradient(to right, var(--gold), var(--secondary));
+        }
+
+        .techniques-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .technique-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 1rem 2rem;
+            background: rgba(255,255,255,0.1);
+            border: 2px solid rgba(255,255,255,0.2);
+            border-radius: 50px;
+            color: white;
+            font-family: 'Nunito', sans-serif;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .tab-btn:hover,
+        .tab-btn.active {
+            background: var(--gold);
+            border-color: var(--gold);
+            color: var(--dark);
+        }
+
+        .technique-content {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .technique-content.active {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .technique-visual {
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 350px;
+        }
+
+        .technique-demo {
+            width: 200px;
+            height: 200px;
+            position: relative;
+        }
+
+        .stitch-pattern {
+            width: 100%;
+            height: 100%;
+            display: grid;
+            gap: 8px;
+        }
+
+        .peyote-pattern {
+            grid-template-columns: repeat(6, 1fr);
+        }
+
+        .brick-pattern {
+            grid-template-columns: repeat(5, 1fr);
+        }
+
+        .herringbone-pattern {
+            grid-template-columns: repeat(4, 1fr);
+        }
+
+        .right-angle-pattern {
+            grid-template-columns: repeat(4, 1fr);
+        }
+
+        .stitch-bead {
+            width: 100%;
+            aspect-ratio: 1;
+            border-radius: 50%;
+            animation: beadPop 0.5s ease forwards;
+            opacity: 0;
+        }
+
+        @keyframes beadPop {
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .technique-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .technique-info p {
+            margin-bottom: 1.5rem;
+            opacity: 0.9;
+            line-height: 1.8;
+        }
+
+        .difficulty {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .difficulty-label {
+            font-weight: 600;
+        }
+
+        .difficulty-dots {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .difficulty-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.3);
+        }
+
+        .difficulty-dot.filled {
+            background: var(--gold);
+        }
+
+        .technique-steps {
+            list-style: none;
+        }
+
+        .technique-steps li {
+            padding: 0.8rem 0;
+            padding-left: 2rem;
+            position: relative;
+            border-left: 2px solid rgba(255,255,255,0.2);
+        }
+
+        .technique-steps li::before {
+            content: attr(data-step);
+            position: absolute;
+            left: -15px;
+            width: 28px;
+            height: 28px;
+            background: var(--gold);
+            color: var(--dark);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+
+        /* Gallery Section */
+        .gallery {
+            background: var(--cream);
+        }
+
+        .gallery-filters {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.8rem 1.5rem;
+            background: white;
+            border: 2px solid var(--accent);
+            border-radius: 50px;
+            font-family: 'Nunito', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            color: var(--text);
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: white;
+        }
+
+        .gallery-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.4s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.03);
+        }
+
+        .gallery-image {
+            width: 100%;
+            height: 300px;
+            background: linear-gradient(135deg, var(--light-pink), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(44, 36, 36, 0.9), transparent);
+            padding: 2rem 1.5rem 1.5rem;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        .gallery-overlay h4 {
+            color: white;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .gallery-overlay p {
+            color: rgba(255,255,255,0.8);
+            font-size: 0.9rem;
+        }
+
+        /* Tutorial Section */
+        .tutorial {
+            background: white;
+        }
+
+        .tutorial-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .tutorial-step {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            padding: 2rem;
+            background: var(--cream);
+            border-radius: 20px;
+            align-items: flex-start;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .tutorial-step:hover {
+            background: var(--light-pink);
+            transform: translateX(10px);
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        .step-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .step-content p {
+            color: var(--text);
+            margin-bottom: 1rem;
+        }
+
+        .step-tips {
+            display: none;
+            background: white;
+            padding: 1rem;
+            border-radius: 10px;
+            margin-top: 1rem;
+        }
+
+        .tutorial-step.expanded .step-tips {
+            display: block;
+        }
+
+        .step-tips h5 {
+            color: var(--secondary);
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .step-tips ul {
+            list-style: none;
+            font-size: 0.9rem;
+        }
+
+        .step-tips li {
+            padding: 0.3rem 0;
+            padding-left: 1rem;
+            position: relative;
+        }
+
+        .step-tips li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--sage);
+        }
+
+        /* Tools Calculator */
+        .calculator {
+            background: linear-gradient(135deg, var(--light-pink), var(--accent));
+            padding: 80px 5%;
+        }
+
+        .calculator-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 30px;
+            padding: 3rem;
+            box-shadow: 0 20px 60px rgba(139, 111, 111, 0.2);
+        }
+
+        .calculator h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--dark);
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .calculator > p {
+            text-align: center;
+            color: var(--text);
+            margin-bottom: 2rem;
+        }
+
+        .calc-form {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .form-group label {
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .form-group input,
+        .form-group select {
+            padding: 1rem;
+            border: 2px solid var(--accent);
+            border-radius: 10px;
+            font-family: 'Nunito', sans-serif;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--secondary);
+        }
+
+        .calc-btn {
+            width: 100%;
+            padding: 1.2rem;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-family: 'Nunito', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .calc-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(139, 111, 111, 0.3);
+        }
+
+        .calc-results {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 2px solid var(--accent);
+            display: none;
+        }
+
+        .calc-results.show {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .result-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .result-item {
+            text-align: center;
+            padding: 1.5rem;
+            background: var(--cream);
+            border-radius: 15px;
+        }
+
+        .result-item .value {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--primary-dark);
+            font-weight: 600;
+        }
+
+        .result-item .label {
+            font-size: 0.9rem;
+            color: var(--text);
+            margin-top: 0.3rem;
+        }
+
+        /* Tips Section */
+        .tips {
+            background: var(--cream);
+        }
+
+        .tips-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .tip-card {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .tip-card:hover {
+            border-color: var(--secondary);
+            transform: translateY(-5px);
+        }
+
+        .tip-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .tip-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--secondary), var(--gold));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .tip-header h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--dark);
+        }
+
+        .tip-card p {
+            color: var(--text);
+            margin-bottom: 1rem;
+        }
+
+        .tip-card ul {
+            list-style: none;
+        }
+
+        .tip-card li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            font-size: 0.95rem;
+        }
+
+        .tip-card li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+        }
+
+        /* FAQ Section */
+        .faq {
+            background: white;
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 1rem;
+            border: 2px solid var(--accent);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: var(--secondary);
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            background: var(--cream);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item.active .faq-question {
+            background: var(--light-pink);
+        }
+
+        .faq-question h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            color: var(--dark);
+            flex: 1;
+        }
+
+        .faq-toggle {
+            width: 30px;
+            height: 30px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        .faq-answer p {
+            padding: 1.5rem;
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        /* Newsletter */
+        .newsletter {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            padding: 80px 5%;
+            text-align: center;
+        }
+
+        .newsletter-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .newsletter h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .newsletter p {
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 2rem;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 1rem;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 1rem 1.5rem;
+            border: none;
+            border-radius: 50px;
+            font-family: 'Nunito', sans-serif;
+            font-size: 1rem;
+        }
+
+        .newsletter-form button {
+            padding: 1rem 2rem;
+            background: var(--gold);
+            color: var(--dark);
+            border: none;
+            border-radius: 50px;
+            font-family: 'Nunito', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .newsletter-form button:hover {
+            background: white;
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 5% 30px;
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand .logo {
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .footer-brand p {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--gold);
+            color: var(--dark);
+        }
+
+        .footer-column h4 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-column a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-column a:hover {
+            color: var(--gold);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.5);
+            font-size: 0.9rem;
+        }
+
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 999;
+            font-size: 1.2rem;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background: var(--primary-dark);
+            transform: translateY(-5px);
+        }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.95);
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .lightbox.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .lightbox-content {
+            max-width: 90%;
+            max-height: 90%;
+            text-align: center;
+        }
+
+        .lightbox-image {
+            width: 600px;
+            height: 500px;
+            background: linear-gradient(135deg, var(--light-pink), var(--accent));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 6rem;
+        }
+
+        .lightbox-caption {
+            color: white;
+            margin-top: 1.5rem;
+        }
+
+        .lightbox-caption h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: rgba(255,255,255,0.1);
+            border: none;
+            border-radius: 50%;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .lightbox-close:hover {
+            background: var(--primary);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 3rem;
+            }
+
+            .hero-text p {
+                margin: 0 auto 2rem;
+            }
+
+            .cta-buttons {
+                justify-content: center;
+            }
+
+            .brooch-showcase {
+                width: 300px;
+                height: 300px;
+            }
+
+            .brooch-main {
+                width: 200px;
+                height: 200px;
+            }
+
+            .brooch-main::before {
+                width: 140px;
+                height: 140px;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .technique-content.active {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline::before {
+                left: 20px;
+            }
+
+            .timeline-item,
+            .timeline-item:nth-child(even) {
+                width: 100%;
+                padding-left: 60px;
+                padding-right: 0;
+                margin-left: 0;
+            }
+
+            .timeline-dot,
+            .timeline-item:nth-child(even) .timeline-dot {
+                left: 10px;
+                right: auto;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                padding: 1rem;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                right: 0;
+                background: white;
+                flex-direction: column;
+                padding: 2rem;
+                gap: 1.5rem;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+                transform: translateY(-150%);
+                transition: transform 0.3s ease;
+            }
+
+            .nav-links.active {
+                transform: translateY(0);
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .menu-toggle.active span:nth-child(1) {
+                transform: rotate(45deg) translate(5px, 5px);
+            }
+
+            .menu-toggle.active span:nth-child(2) {
+                opacity: 0;
+            }
+
+            .menu-toggle.active span:nth-child(3) {
+                transform: rotate(-45deg) translate(5px, -5px);
+            }
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-header h2 {
+                font-size: 2.2rem;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .result-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .newsletter-form {
+                flex-direction: column;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .social-links {
+                justify-content: center;
+            }
+
+            .tips-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo">
+            <div class="logo-icon">💎</div>
+            BeadCraft
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#history">History</a></li>
+            <li><a href="#materials">Materials</a></li>
+            <li><a href="#techniques">Techniques</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#tutorial">Tutorial</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>The Art of <span>Brooch Beading</span></h1>
+                <p>Discover the timeless craft of creating stunning beaded brooches. From delicate seed beads to dazzling crystals, learn how to transform tiny beads into wearable works of art.</p>
+                <div class="cta-buttons">
+                    <a href="#tutorial" class="btn btn-primary">Start Creating →</a>
+                    <a href="#gallery" class="btn btn-secondary">View Gallery</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="brooch-showcase">
+                    <div class="brooch-main"></div>
+                    <div class="bead bead-1"></div>
+                    <div class="bead bead-2"></div>
+                    <div class="bead bead-3"></div>
+                    <div class="bead bead-4"></div>
+                    <div class="sparkle"></div>
+                    <div class="sparkle"></div>
+                    <div class="sparkle"></div>
+                    <div class="sparkle"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-header">
+            <h2>What is Brooch Beading?</h2>
+            <div class="divider"></div>
+            <p>An exquisite fusion of jewelry-making and textile arts</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-image">
+                <div class="about-image-main"></div>
+                <div class="floating-card card-1">
+                    <h4>100+ Years</h4>
+                    <p>Of artistic tradition</p>
+                </div>
+                <div class="floating-card card-2">
+                    <h4>Endless Styles</h4>
+                    <p>From classic to modern</p>
+                </div>
+            </div>
+            <div class="about-content">
+                <h3>Transform Tiny Beads into Wearable Art</h3>
+                <p>Brooch beading is a specialized craft that combines the precision of jewelry-making with the creativity of textile arts. Using various beading techniques, artisans attach individual beads to a backing material to create intricate, three-dimensional pins that serve as both accessories and artistic statements.</p>
+                <p>Whether you're drawn to vintage-inspired floral designs, contemporary geometric patterns, or whimsical animal motifs, brooch beading offers endless possibilities for self-expression.</p>
+                <ul class="feature-list">
+                    <li>
+                        <div class="feature-icon">✂️</div>
+                        <div>
+                            <strong>Precision Craftsmanship</strong>
+                            <p>Each bead is carefully placed to create detailed patterns and textures</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="feature-icon">🎨</div>
+                        <div>
+                            <strong>Creative Freedom</strong>
+                            <p>Mix colors, materials, and techniques for unique designs</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="feature-icon">💫</div>
+                        <div>
+                            <strong>Wearable Art</strong>
+                            <p>Create pieces that make a statement on any outfit</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section class="history" id="history">
+        <div class="section-header">
+            <h2>A Rich History</h2>
+            <div class="divider"></div>
+            <p>The evolution of beaded brooches through the ages</p>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="timeline-dot"></div>
+                    <span class="era">Ancient Times</span>
+                    <h4>Origins of Adornment</h4>
+                    <p>Early civilizations used shells, bones, and stones as decorative pins. The Egyptians crafted elaborate beaded jewelry using faience beads as early as 4000 BCE.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="timeline-dot"></div>
+                    <span class="era">Victorian Era</span>
+                    <h4>The Golden Age</h4>
+                    <p>Beaded brooches flourished during Queen Victoria's reign. Jet beads, seed pearls, and intricate beadwork became fashionable mourning jewelry and everyday accessories.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="timeline-dot"></div>
+                    <span class="era">Art Deco Period</span>
+                    <h4>Geometric Revolution</h4>
+                    <p>The 1920s-30s brought bold geometric designs, incorporating glass beads, rhinestones, and new synthetic materials in striking patterns.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="timeline-dot"></div>
+                    <span class="era">Modern Renaissance</span>
+                    <h4>Contemporary Craft</h4>
+                    <p>Today's artists blend traditional techniques with modern materials, creating everything from delicate botanical pieces to bold statement brooches using Miyuki beads, Swarovski crystals, and innovative backing materials.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Materials Section -->
+    <section class="materials" id="materials">
+        <div class="section-header">
+            <h2>Essential Materials</h2>
+            <div class="divider"></div>
+            <p>Everything you need to start your beading journey</p>
+        </div>
+        <div class="materials-grid">
+            <div class="material-card" onclick="toggleMaterial(this)">
+                <div class="material-icon">🔮</div>
+                <h3>Beads</h3>
+                <p>The stars of the show—from tiny seed beads to sparkling crystals</p>
+                <div class="material-details">
+                    <ul>
+                        <li><strong>Seed Beads:</strong> Size 11/0 and 15/0 for detailed work</li>
+                        <li><strong>Delica Beads:</strong> Cylindrical, uniform beads for flat peyote</li>
+                        <li><strong>Crystal Beads:</strong> Swarovski or Czech crystals for sparkle</li>
+                        <li><strong>Bugle Beads:</strong> Tubular beads for linear designs</li>
+                        <li><strong>Pearl Beads:</strong> For elegant, classic designs</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="material-card" onclick="toggleMaterial(this)">
+                <div class="material-icon">🧵</div>
+                <h3>Thread & Needles</h3>
+                <p>The foundation that holds your masterpiece together</p>
+                <div class="material-details">
+                    <ul>
+                        <li><strong>Nymo Thread:</strong> Nylon, comes in various sizes (D is popular)</li>
+                        <li><strong>FireLine:</strong> Braided, strong, doesn't stretch</li>
+                        <li><strong>Beading Needles:</strong> Size 10, 12, or 15 depending on bead size</li>
+                        <li><strong>Thread Conditioner:</strong> Prevents tangling and fraying</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="material-card" onclick="toggleMaterial(this)">
+                <div class="material-icon">📐</div>
+                <h3>Backing Materials</h3>
+                <p>The sturdy base that supports your beadwork</p>
+                <div class="material-details">
+                    <ul>
+                        <li><strong>Stiff Felt:</strong> Traditional, easy to pierce</li>
+                        <li><strong>Bead Embroidery Foundation:</strong> Pre-stiffened fabric</li>
+                        <li><strong>Ultrasuede:</strong> Soft backing for finished look</li>
+                        <li><strong>Leather:</strong> Durable, professional finish</li>
+                        <li><strong>Cardboard/Plastic:</strong> Extra stiffness for large pieces</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="material-card" onclick="toggleMaterial(this)">
+                <div class="material-icon">🔧</div>
+                <h3>Tools</h3>
+                <p>Essential implements for precision work</p>
+                <div class="material-details">
+                    <ul>
+                        <li><strong>Sharp Scissors:</strong> For cutting backing and thread</li>
+                        <li><strong>Bead Mat:</strong> Prevents beads from rolling</li>
+                        <li><strong>Chain-nose Pliers:</strong> For pulling needles through tight spots</li>
+                        <li><strong>Thread Burner:</strong> Clean thread ends</li>
+                        <li><strong>Magnifier:</strong> For detailed work</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="material-card" onclick="toggleMaterial(this)">
+                <div class="material-icon">📎</div>
+                <h3>Findings</h3>
+                <p>Hardware that turns your beadwork into a wearable pin</p>
+                <div class="material-details">
+                    <ul>
+                        <li><strong>Pin Backs:</strong> Various sizes, choose for brooch weight</li>
+                        <li><strong>Bar Pins:</strong> Traditional straight pins</li>
+                        <li><strong>Locking Pin Backs:</strong> Extra security for heavy pieces</li>
+                        <li><strong>Brooch Converters:</strong> Convert to pendant or magnet</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="material-card" onclick="toggleMaterial(this)">
+                <div class="material-icon">✨</div>
+                <h3>Embellishments</h3>
+                <p>Special additions that make your piece unique</p>
+                <div class="material-details">
+                    <ul>
+                        <li><strong>Cabochons:</strong> Flat-backed stones as focal points</li>
+                        <li><strong>Sequins:</strong> Add shimmer and dimension</li>
+                        <li><strong>Rhinestones:</strong> Crystal accents</li>
+                        <li><strong>Charms:</strong> Metal or resin additions</li>
+                        <li><strong>Feathers/Fabric:</strong> Mixed media elements</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Techniques Section -->
+    <section class="techniques" id="techniques">
+        <div class="section-header">
+            <h2>Beading Techniques</h2>
+            <div class="divider"></div>
+            <p>Master these fundamental stitches for brooch beading</p>
+        </div>
+        <div class="techniques-container">
+            <div class="technique-tabs">
+                <button class="tab-btn active" data-tab="peyote">Peyote Stitch</button>
+                <button class="tab-btn" data-tab="brick">Brick Stitch</button>
+                <button class="tab-btn" data-tab="herringbone">Herringbone</button>
+                <button class="tab-btn" data-tab="rightangle">Right Angle Weave</button>
+            </div>
+
+            <div class="technique-content active" id="peyote">
+                <div class="technique-visual">
+                    <div class="technique-demo">
+                        <div class="stitch-pattern peyote-pattern" id="peyotePattern"></div>
+                    </div>
+                </div>
+                <div class="technique-info">
+                    <h3>Peyote Stitch</h3>
+                    <div class="difficulty">
+                        <span class="difficulty-label">Difficulty:</span>
+                        <div class="difficulty-dots">
+                            <span class="difficulty-dot filled"></span>
+                            <span class="difficulty-dot filled"></span>
+                            <span class="difficulty-dot"></span>
+                            <span class="difficulty-dot"></span>
+                            <span class="difficulty-dot"></span>
+                        </div>
+                    </div>
+                    <p>One of the most versatile bead weaving techniques, peyote stitch creates a smooth, flexible fabric with an offset brick-like pattern. Perfect for creating flat panels that can be shaped into brooch components.</p>
+                    <ul class="technique-steps">
+                        <li data-step="1">String an even number of beads for your base row</li>
+                        <li data-step="2">Pick up one bead, skip one bead, pass through the next</li>
+                        <li data-step="3">Continue adding beads in the "up" positions</li>
+                        <li data-step="4">For the next row, add beads into the spaces created</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="technique-content" id="brick">
+                <div class="technique-visual">
+                    <div class="technique-demo">
+                        <div class="stitch-pattern brick-pattern" id="brickPattern"></div>
+                    </div>
+                </div>
+                <div class="technique-info">
+                    <h3>Brick Stitch</h3>
+                    <div class="difficulty">
+                        <span class="difficulty-label">Difficulty:</span>
+                        <div class="difficulty-dots">
+                            <span class="difficulty-dot filled"></span>
+                            <span class="difficulty-dot filled"></span>
+                            <span class="difficulty-dot filled"></span>
+                            <span class="difficulty-dot"></span>
+                            <span class="difficulty-dot"></span>
+                        </div>
+                    </div>
+                    <p>Creates a sturdy fabric that looks like a brick wall. Excellent for shaped pieces and detailed designs because you can easily increase and decrease to create curves and angles.</p>
+                    <ul class="technique-steps">
+                        <li data-step="1">Create a ladder stitch base row</li>
+                        <li data-step="2">Pick up two beads, pass under the thread between beads below</li>
+                        <li data-step="3">Pass back up through the second bead added</li>
+                        <li data-step="4">Continue adding single beads, hooking under threads</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="technique-content" id="herringbone">
+                <div class="technique-visual">
+                    <div class="technique-demo">
+                        <div class="stitch-pattern herringbone-pattern" id="herringbonePattern"></div>
+                    </div>
+                </div>
+                <div class="technique-info">
+                    <h3>Herringbone Stitch</h3>
+                    <div class="difficulty">
+                        <span class="difficulty-label">Difficulty:</span>
+                        <div class="difficulty-dots">
+                            <span class="difficulty-dot filled"></span>
+                            <span class="difficulty-dot filled"></span>
+                            <span class="difficulty-dot filled"></span>
+                            <span class="difficulty-dot filled"></span>
+                            <span class="difficulty-dot"></span>
+                        </div>
+                    </div>
+                    <p>Also called Ndebele stitch, this technique creates a distinctive V-pattern fabric with beautiful drape. The angled beads catch light beautifully, perfect for dimensional brooch petals.</p>
+                    <ul class="technique-steps">
+                        <li data-step="1">Start with a ladder stitch base of even bead count</li>
+                        <li data-step="2">Pick up two beads, pass down through the next base bead</li>
+                        <li data-step="3">Pass up through the following bead, add two more</li>
+                        <li data-step="4">The V-pattern emerges as you build rows</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="technique-content" id="rightangle">
+                <div class="technique-visual">
+                    <div class="technique-demo">
+                        <div class="stitch-pattern right-angle-pattern" id="rightAnglePattern"></div>
+                    </div>
+                </div>
+                <div class="technique-info">
+                    <h3>Right Angle Weave</h3>
+                    <div class="difficulty">
+                        <span class="difficulty-label">Difficulty:</span>
+                        <div class="difficulty-dots">
+                            <span class="difficulty-dot filled"></span>
+                            <span class="difficulty-dot filled"></span>
+                            <span class="difficulty-dot filled"></span>
+                            <span class="difficulty-dot filled"></span>
+                            <span class="difficulty-dot filled"></span>
+                        </div>
+                    </div>
+                    <p>Creates a fabric of connected squares with excellent flexibility. The open structure is perfect for embedding cabochons and creating bezels for focal stones in brooches.</p>
+                    <ul class="technique-steps">
+                        <li data-step="1">String four beads, tie into a circle</li>
+                        <li data-step="2">Add three beads, pass through the bead you exited</li>
+                        <li data-step="3">Continue adding 3-bead units, sharing one bead with previous unit</li>
+                        <li data-step="4">Build rows by connecting to existing units</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="section-header">
+            <h2>Inspiration Gallery</h2>
+            <div class="divider"></div>
+            <p>Explore stunning beaded brooch designs</p>
+        </div>
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">All Designs</button>
+            <button class="filter-btn" data-filter="floral">Floral</button>
+            <button class="filter-btn" data-filter="animals">Animals</button>
+            <button class="filter-btn" data-filter="geometric">Geometric</button>
+            <button class="filter-btn" data-filter="vintage">Vintage</button>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item" data-category="floral" onclick="openLightbox(this)">
+                <div class="gallery-image">🌸</div>
+                <div class="gallery-overlay">
+                    <h4>Cherry Blossom</h4>
+                    <p>Delicate pink petal design</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="animals" onclick="openLightbox(this)">
+                <div class="gallery-image">🦋</div>
+                <div class="gallery-overlay">
+                    <h4>Monarch Butterfly</h4>
+                    <p>Detailed wing patterns</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="geometric" onclick="openLightbox(this)">
+                <div class="gallery-image">💠</div>
+                <div class="gallery-overlay">
+                    <h4>Art Deco Diamond</h4>
+                    <p>Bold geometric shapes</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="vintage" onclick="openLightbox(this)">
+                <div class="gallery-image">📿</div>
+                <div class="gallery-overlay">
+                    <h4>Victorian Cameo</h4>
+                    <p>Classic beaded portrait</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="floral" onclick="openLightbox(this)">
+                <div class="gallery-image">🌹</div>
+                <div class="gallery-overlay">
+                    <h4>Rose Bouquet</h4>
+                    <p>Layered 3D petals</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="animals" onclick="openLightbox(this)">
+                <div class="gallery-image">🐝</div>
+                <div class="gallery-overlay">
+                    <h4>Honeybee</h4>
+                    <p>Crystal-studded wings</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tutorial Section -->
+    <section class="tutorial" id="tutorial">
+        <div class="section-header">
+            <h2>Beginner's Tutorial</h2>
+            <div class="divider"></div>
+            <p>Create your first beaded brooch in 8 simple steps</p>
+        </div>
+        <div class="tutorial-container">
+            <div class="tutorial-step" onclick="toggleStep(this)">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>Design Your Brooch</h3>
+                    <p>Start with a simple design—a circle, heart, or leaf shape works well for beginners. Sketch your design and choose your color palette.</p>
+                    <div class="step-tips">
+                        <h5>💡 Pro Tips:</h5>
+                        <ul>
+                            <li>Start with 2-3 colors maximum</li>
+                            <li>Consider the occasion—formal or casual?</li>
+                            <li>Size matters: 2-3 inches is ideal for beginners</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="tutorial-step" onclick="toggleStep(this)">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>Prepare Your Materials</h3>
+                    <p>Cut your backing material slightly larger than your design. Gather beads, thread, needle, and have your pattern visible.</p>
+                    <div class="step-tips">
+                        <h5>💡 Pro Tips:</h5>
+                        <ul>
+                            <li>Use a bead mat to prevent rolling</li>
+                            <li>Organize beads by color in small dishes</li>
+                            <li>Cut 2 arm lengths of thread to start</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="tutorial-step" onclick="toggleStep(this)">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>Transfer Your Design</h3>
+                    <p>Draw or trace your design onto the backing material using a fine-tip marker or pencil. Mark where key features and colors will go.</p>
+                    <div class="step-tips">
+                        <h5>💡 Pro Tips:</h5>
+                        <ul>
+                            <li>Use a light box for tracing complex designs</li>
+                            <li>Mark the center point for symmetrical designs</li>
+                            <li>Consider bead placement before you start</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="tutorial-step" onclick="toggleStep(this)">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h3>Outline with Backstitch</h3>
+                    <p>Thread your needle and knot the end. Come up through the backing and use backstitch beading to outline your design first.</p>
+                    <div class="step-tips">
+                        <h5>💡 Pro Tips:</h5>
+                        <ul>
+                            <li>Use 2-4 beads per backstitch</li>
+                            <li>Keep tension even—not too tight or loose</li>
+                            <li>Secure thread on back with small stitches</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="tutorial-step" onclick="toggleStep(this)">
+                <div class="step-number">5</div>
+                <div class="step-content">
+                    <h3>Fill in the Design</h3>
+                    <p>Work from the outline inward, filling areas with beads. Use rows of backstitch or scatter beads randomly for texture.</p>
+                    <div class="step-tips">
+                        <h5>💡 Pro Tips:</h5>
+                        <ul>
+                            <li>Work in sections by color</li>
+                            <li>Vary bead sizes for dimension</li>
+                            <li>Add larger accent beads or crystals last</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="tutorial-step" onclick="toggleStep(this)">
+                <div class="step-number">6</div>
+                <div class="step-content">
+                    <h3>Add Details & Texture</h3>
+                    <p>Enhance your design with accent beads, stacked beads for dimension, or fringe for movement.</p>
+                    <div class="step-tips">
+                        <h5>💡 Pro Tips:</h5>
+                        <ul>
+                            <li>Stack small beads on larger ones for 3D effect</li>
+                            <li>Add crystals at focal points</li>
+                            <li>Create loops or fringe at edges</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="tutorial-step" onclick="toggleStep(this)">
+                <div class="step-number">7</div>
+                <div class="step-content">
+                    <h3>Finish the Edges</h3>
+                    <p>Trim the backing close to the beadwork. Add a cardboard stabilizer and backing fabric. Finish edges with picot or whipstitch edging.</p>
+                    <div class="step-tips">
+                        <h5>💡 Pro Tips:</h5>
+                        <ul>
+                            <li>Leave about 2mm of backing around beads</li>
+                            <li>Use matching or contrasting edge beads</li>
+                            <li>Brick stitch edging is most durable</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="tutorial-step" onclick="toggleStep(this)">
+                <div class="step-number">8</div>
+                <div class="step-content">
+                    <h3>Attach the Pin Back</h3>
+                    <p>Sew or glue a pin back to the finished brooch, positioned in the upper third for proper balance when worn.</p>
+                    <div class="step-tips">
+                        <h5>💡 Pro Tips:</h5>
+                        <ul>
+                            <li>Position pin above center so brooch hangs straight</li>
+                            <li>Use E6000 glue for extra security</li>
+                            <li>Consider a locking pin back for heavy pieces</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section class="calculator">
+        <div class="calculator-container">
+            <h2>Bead Calculator</h2>
+            <p>Estimate how many beads you need for your project</p>
+            <form class="calc-form" id="beadCalculator">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="width">Width (inches)</label>
+                        <input type="number" id="width" step="0.1" min="0.5" max="12" value="2" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="height">Height (inches)</label>
+                        <input type="number" id="height" step="0.1" min="0.5" max="12" value="2" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="beadSize">Bead Size</label>
+                        <select id="beadSize" required>
+                            <option value="18">Size 15/0 (1.3mm)</option>
+                            <option value="14" selected>Size 11/0 (1.8mm)</option>
+                            <option value="10">Size 8/0 (2.5mm)</option>
+                            <option value="8">Size 6/0 (3.3mm)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="coverage">Coverage</label>
+                        <select id="coverage" required>
+                            <option value="1">Full coverage (100%)</option>
+                            <option value="0.75" selected>Dense (75%)</option>
+                            <option value="0.5">Moderate (50%)</option>
+                            <option value="0.25">Sparse (25%)</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="calc-btn">Calculate Beads Needed</button>
+            </form>
+            <div class="calc-results" id="calcResults">
+                <div class="result-grid">
+                    <div class="result-item">
+                        <div class="value" id="beadCount">0</div>
+                        <div class="label">Beads Needed</div>
+                    </div>
+                    <div class="result-item">
+                        <div class="value" id="gramWeight">0g</div>
+                        <div class="label">Approximate Weight</div>
+                    </div>
+                    <div class="result-item">
+                        <div class="value" id="threadLength">0"</div>
+                        <div class="label">Thread Length</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section class="tips">
+        <div class="section-header">
+            <h2>Expert Tips</h2>
+            <div class="divider"></div>
+            <p>Wisdom from experienced beaders</p>
+        </div>
+        <div class="tips-grid">
+            <div class="tip-card">
+                <div class="tip-header">
+                    <div class="tip-icon">💡</div>
+                    <h3>Thread Management</h3>
+                </div>
+                <p>Good thread habits prevent frustration and create durable pieces.</p>
+                <ul>
+                    <li>Condition thread with beeswax or Thread Heaven</li>
+                    <li>Never work with thread longer than 2 arm lengths</li>
+                    <li>Tie off before thread gets too short to handle</li>
+                    <li>Weave ends through multiple beads, not just knots</li>
+                </ul>
+            </div>
+            <div class="tip-card">
+                <div class="tip-header">
+                    <div class="tip-icon">🎨</div>
+                    <h3>Color Selection</h3>
+                </div>
+                <p>Color choices can make or break your design.</p>
+                <ul>
+                    <li>Test colors together before committing</li>
+                    <li>Consider how colors look in different lighting</li>
+                    <li>Matte beads recede; shiny beads advance</li>
+                    <li>Include value contrast (light, medium, dark)</li>
+                </ul>
+            </div>
+            <div class="tip-card">
+                <div class="tip-header">
+                    <div class="tip-icon">🔍</div>
+                    <h3>Precision Techniques</h3>
+                </div>
+                <p>Small details add up to professional results.</p>
+                <ul>
+                    <li>Use good lighting and magnification</li>
+                    <li>Keep consistent tension throughout</li>
+                    <li>Count beads twice—fix mistakes immediately</li>
+                    <li>Press beadwork flat as you go with a finger</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+            <div class="divider"></div>
+            <p>Common questions about brooch beading</p>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item" onclick="toggleFaq(this)">
+                <div class="faq-question">
+                    <h4>How long does it take to make a beaded brooch?</h4>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>It depends on size and complexity. A simple 2-inch design might take 2-4 hours for a beginner. Intricate pieces with detailed patterns, 3D elements, or edge finishing can take 10-20+ hours. As you gain experience, your speed will increase, but most beaders find the process meditative rather than rushed.</p>
+                </div>
+            </div>
+            <div class="faq-item" onclick="toggleFaq(this)">
+                <div class="faq-question">
+                    <h4>What's the best bead type for beginners?</h4>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Size 11/0 seed beads are ideal for beginners—they're large enough to handle easily but small enough for detailed work. Japanese seed beads (Miyuki, Toho) have more consistent sizing than Czech beads, making them easier to work with. Delica beads are perfect for peyote stitch due to their cylindrical shape.</p>
+                </div>
+            </div>
+            <div class="faq-item" onclick="toggleFaq(this)">
+                <div class="faq-question">
+                    <h4>How do I prevent my thread from tangling?</h4>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Use thread conditioner (Thread Heaven, beeswax, or microcrystalline wax), work with shorter thread lengths, and let your needle hang occasionally to untwist. Pull thread slowly and steadily rather than quickly. If knots form, use a needle to gently loosen them before they tighten.</p>
+                </div>
+            </div>
+            <div class="faq-item" onclick="toggleFaq(this)">
+                <div class="faq-question">
+                    <h4>Can beaded brooches get wet?</h4>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>It's best to avoid getting them wet. While many modern beads and threads are colorfast, moisture can weaken thread, loosen glue, and potentially cause color bleeding with some beads. Remove brooches before swimming, showering, or in heavy rain. If a brooch gets wet, blot it dry and let it air dry completely before wearing.</p>
+                </div>
+            </div>
+            <div class="faq-item" onclick="toggleFaq(this)">
+                <div class="faq-question">
+                    <h4>How do I store beaded brooches?</h4>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Store brooches individually in soft pouches or compartmented jewelry boxes to prevent scratching and tangling. Keep them away from direct sunlight to prevent color fading. For 3D pieces, stuff the backing with acid-free tissue to maintain shape. Avoid humid environments which can degrade thread over time.</p>
+                </div>
+            </div>
+            <div class="faq-item" onclick="toggleFaq(this)">
+                <div class="faq-question">
+                    <h4>Where can I buy quality beading supplies?</h4>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Quality supplies can be found at dedicated bead stores, craft stores (like Michaels, Jo-Ann), and online retailers such as Fire Mountain Gems, Artbeads, Fusion Beads, and Beadaholique. For Japanese beads specifically, check Miyuki and Toho authorized dealers. Local bead societies often know the best regional sources.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h2>Join Our Community</h2>
+            <p>Get weekly tutorials, pattern ideas, and exclusive tips delivered to your inbox.</p>
+            <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <div class="logo-icon">💎</div>
+                    BeadCraft
+                </a>
+                <p>Inspiring creativity through the art of beading since 2020. Join thousands of crafters on their beading journey.</p>
+                <div class="social-links">
+                    <a href="#">📘</a>
+                    <a href="#">📸</a>
+                    <a href="#">📌</a>
+                    <a href="#">▶️</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Learn</h4>
+                <ul>
+                    <li><a href="#tutorial">Tutorials</a></li>
+                    <li><a href="#techniques">Techniques</a></li>
+                    <li><a href="#materials">Materials Guide</a></li>
+                    <li><a href="#">Video Courses</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#">Patterns</a></li>
+                    <li><a href="#">Community</a></li>
+                    <li><a href="#">Events</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Submit Your Work</a></li>
+                    <li><a href="#">Partnerships</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 BeadCraft. Made with 💜 for beaders everywhere.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" onclick="closeLightbox()">×</button>
+        <div class="lightbox-content">
+            <div class="lightbox-image" id="lightboxImage">🌸</div>
+            <div class="lightbox-caption">
+                <h3 id="lightboxTitle">Design Title</h3>
+                <p id="lightboxDesc">Design description</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Navigation scroll effect
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+                backToTop.classList.add('visible');
+            } else {
+                navbar.classList.remove('scrolled');
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Scroll to top
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Material cards toggle
+        function toggleMaterial(card) {
+            card.classList.toggle('expanded');
+        }
+
+        // Technique tabs
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const techniqueContents = document.querySelectorAll('.technique-content');
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const tabId = btn.getAttribute('data-tab');
+                
+                tabBtns.forEach(b => b.classList.remove('active'));
+                techniqueContents.forEach(c => c.classList.remove('active'));
+                
+                btn.classList.add('active');
+                document.getElementById(tabId).classList.add('active');
+                
+                // Animate beads for the selected technique
+                animateBeads(tabId);
+            });
+        });
+
+        // Animate stitch patterns
+        function animateBeads(technique) {
+            const patterns = {
+                peyote: { cols: 6, rows: 8, colors: ['#D4A574', '#C9A962', '#8B6F6F', '#E8D5C4'] },
+                brick: { cols: 5, rows: 7, colors: ['#A8B5A0', '#D4A574', '#6B4F4F', '#C9A962'] },
+                herringbone: { cols: 4, rows: 8, colors: ['#8B6F6F', '#E8D5C4', '#D4A574', '#A8B5A0'] },
+                rightangle: { cols: 4, rows: 4, colors: ['#C9A962', '#8B6F6F', '#D4A574', '#E8D5C4'] }
+            };
+
+            const pattern = patterns[technique];
+            const container = document.getElementById(technique).querySelector('.stitch-pattern');
+            container.innerHTML = '';
+
+            const totalBeads = pattern.cols * pattern.rows;
+            
+            for (let i = 0; i < totalBeads; i++) {
+                const bead = document.createElement('div');
+                bead.className = 'stitch-bead';
+                bead.style.background = `radial-gradient(circle at 30% 30%, #fff, ${pattern.colors[i % pattern.colors.length]})`;
+                bead.style.animationDelay = `${i * 0.05}s`;
+                container.appendChild(bead);
+            }
+        }
+
+        // Initialize first technique animation
+        animateBeads('peyote');
+
+        // Gallery filter
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.getAttribute('data-filter');
+                
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                galleryItems.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                        item.style.animation = 'fadeIn 0.5s ease forwards';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Lightbox
+        function openLightbox(item) {
+            const lightbox = document.getElementById('lightbox');
+            const image = item.querySelector('.gallery-image').innerHTML;
+            const title = item.querySelector('h4').textContent;
+            const desc = item.querySelector('p').textContent;
+            
+            document.getElementById('lightboxImage').innerHTML = image;
+            document.getElementById('lightboxTitle').textContent = title;
+            document.getElementById('lightboxDesc').textContent = desc;
+            
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // Close lightbox on escape or background click
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+
+        document.getElementById('lightbox').addEventListener('click', (e) => {
+            if (e.target.id === 'lightbox') closeLightbox();
+        });
+
+        // Tutorial steps toggle
+        function toggleStep(step) {
+            step.classList.toggle('expanded');
+        }
+
+        // FAQ toggle
+        function toggleFaq(item) {
+            const wasActive = item.classList.contains('active');
+            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+            if (!wasActive) item.classList.add('active');
+        }
+
+        // Bead calculator
+        document.getElementById('beadCalculator').addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const width = parseFloat(document.getElementById('width').value);
+            const height = parseFloat(document.getElementById('height').value);
+            const beadsPerInch = parseInt(document.getElementById('beadSize').value);
+            const coverage = parseFloat(document.getElementById('coverage').value);
+            
+            const area = width * height;
+            const beadsNeeded = Math.ceil(area * beadsPerInch * beadsPerInch * coverage);
+            const gramWeight = (beadsNeeded / 110).toFixed(1); // Approx 110 size 11/0 beads per gram
+            const threadLength = Math.ceil(beadsNeeded * 0.15); // Approx 0.15 inches thread per bead
+            
+            document.getElementById('beadCount').textContent = beadsNeeded.toLocaleString();
+            document.getElementById('gramWeight').textContent = gramWeight + 'g';
+            document.getElementById('threadLength').textContent = threadLength + '"';
+            
+            document.getElementById('calcResults').classList.add('show');
+        });
+
+        // Newsletter form
+        function handleNewsletter(e) {
+            e.preventDefault();
+            const email = e.target.querySelector('input').value;
+            alert(`Thanks for subscribing with ${email}! Check your inbox for a welcome message.`);
+            e.target.reset();
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for scroll animation
+        document.querySelectorAll('.timeline-item, .material-card, .tip-card, .gallery-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
